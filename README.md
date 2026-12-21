@@ -36,6 +36,7 @@
 
 ```
 dw-preset-lianhua/
+├── LICENSE                      # Apache 2.0
 ├── SKILL.md                     # 技能正文：铁律 + 第 0～6 步
 └── references/
     ├── fingerprint_card.md      # 文风指纹卡：怎么抽样、怎么清点出数字
@@ -64,3 +65,7 @@ dw-preset-lianhua/
 ## 下一步：预设强化
 
 炼化是第一阶段。想继续去 AI 味，用朱雀检测对照真人基准反复测、反复调，就是第二阶段「预设强化」（`dw-preset-qianghua`）。
+
+## 许可证
+
+[Apache License 2.0](LICENSE)。Copyright 2026 swjybky。欢迎转载、修改、二次分发，请保留许可证和出处。
